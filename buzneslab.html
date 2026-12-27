@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ru" class="nojs">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.remove("nojs")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buzneslab — сайты и Telegram-боты для бизнеса в Беларуси</title>
+<meta name="description" content="Лендинги, корпоративные сайты, редизайн и Telegram-боты. Понятные цены в BYN, сроки и предоплата 50%.">
+<meta property="og:title" content="Buzneslab — сайты и Telegram-боты для бизнеса в Беларуси"><meta property="og:description" content="Лендинги, корпоративные сайты, редизайн и Telegram-боты. Понятные цены в BYN, сроки и предоплата 50%."><meta property="og:type" content="website"><meta property="og:locale" content="ru_BY">
+<meta name="theme-color" content="#05070d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305070d'/%3E%3Cpath d='M9 22l7-12 7 12' stroke='%2322d3ee' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#05070d;--bg2:#0a1226;--line:#16233f;--tx:#f2f6ff;--mut:#9aa9c7;--cy:#22d3ee;--bl:#3b82f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Onest,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 400px at 80% -5%,#0e2a5a66,transparent),radial-gradient(600px 400px at 0% 40%,#0a3a5a33,transparent)}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;font-weight:500;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:28px;padding:14px max(20px,5vw);background:#05070dcc;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{font:600 20px Unbounded,sans-serif;text-decoration:none}.logo b{color:var(--cy)}
+.nav nav{display:flex;gap:22px;margin-left:auto}.nav nav a{color:var(--mut);text-decoration:none;font-size:15px}.nav nav a:hover{color:var(--tx)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 16px Onest,sans-serif;color:#03111a;background:linear-gradient(135deg,var(--cy),var(--bl));padding:14px 26px;border-radius:12px;text-decoration:none;box-shadow:0 0 28px #22d3ee33;transition:box-shadow .2s,transform .2s}
+.btn:hover{box-shadow:0 0 38px #22d3ee66;transform:translateY(-1px)}
+.btn.small{padding:9px 16px;font-size:14px}.btn.ghost{background:none;color:var(--tx);border:1px solid #2a3d66;box-shadow:none}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer}.burger span{display:block;height:2px;background:var(--tx);margin:7px 8px}
+main{max-width:1160px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;min-height:calc(100vh - 70px);padding:50px 0}
+.hero h1{font-size:clamp(30px,4.6vw,56px);margin-bottom:22px}
+.lead{color:var(--mut);font-size:19px;max-width:520px;margin:0 0 30px}.actions{display:flex;gap:14px;flex-wrap:wrap}
+.stage{position:relative;height:430px}
+.browser{position:absolute;inset:0 40px 70px 0;border:1px solid #23407a;border-radius:16px;background:linear-gradient(160deg,#0b1730,#060a14);box-shadow:0 0 80px #1d4ed833,inset 0 0 0 1px #ffffff08;overflow:hidden}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}.bar i{width:9px;height:9px;border-radius:50%;background:#26354f}
+.bar span{margin-left:12px;font-size:12px;color:var(--mut);background:#0d1a33;padding:3px 12px;border-radius:8px}
+.screen{padding:22px}.sk{background:#12244a;border-radius:8px;margin-bottom:12px;animation:pulse 3s ease-in-out infinite}
+.sk.h{height:34px;width:60%;background:linear-gradient(90deg,var(--cy),var(--bl));opacity:.85}.sk.l{height:12px}.w70{width:70%}.w50{width:50%}
+.sk.btnsk{height:34px;width:130px;border:1px solid var(--cy);background:#22d3ee1a;margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}.sk.c{height:84px}
+@keyframes pulse{50%{opacity:.55}}
+.code{position:absolute;right:0;top:40px;margin:0;width:230px;min-height:150px;padding:14px;background:#050b18f2;border:1px solid #23407a;border-radius:12px;font:12.5px/1.6 Consolas,monospace;color:#7dd3fc;white-space:pre-wrap;box-shadow:0 0 40px #0006}
+.code::after{content:"▌";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.tg{position:absolute;left:30px;bottom:0;width:260px;padding:12px;background:#0a1226;border:1px solid #23407a;border-radius:14px;display:grid;gap:8px}
+.msg{font-size:13px;padding:8px 12px;border-radius:12px;max-width:85%}.msg.in{background:#14264a}.msg.out{background:linear-gradient(135deg,#0e7490,#1d4ed8);justify-self:end}
+.sec{padding:80px 0}.sec h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:12px}.sub{color:var(--mut);max-width:640px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px}.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card,.work,.why>div{background:linear-gradient(180deg,#0b1428,#070d1b);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card:hover{border-color:#2b5bb5}.card h3{font-size:18px}.card p{margin:0;color:var(--mut)}
+.price{font:600 24px Unbounded,sans-serif;color:var(--cy);margin-top:6px}.meta{font-size:14px;color:var(--mut)}.card .btn{margin-top:auto;text-align:center}
+.work{padding:0;overflow:hidden}.work>*:not(.thumb){margin:0 24px}.work h3{margin-top:4px;font-size:18px}.work p{color:var(--mut);margin-bottom:24px}
+.tag{font-style:normal;font-size:13px;color:#fbbf24;border:1px solid #fbbf2455;border-radius:20px;padding:2px 12px;align-self:flex-start;margin-top:18px!important}
+.thumb{height:170px;display:flex;flex-direction:column;gap:10px;justify-content:center;padding:0 28px}.thumb span{height:12px;border-radius:6px;background:#ffffff22}.thumb span:first-child{height:26px;width:65%;background:#ffffff55}.thumb span:last-child{width:40%}
+.t1{background:linear-gradient(135deg,#0c4a6e,#05070d)}.t2{background:linear-gradient(135deg,#1e3a8a,#05070d)}.t3{background:linear-gradient(135deg,#134e4a,#05070d)}
+.why h3{font-size:17px}.why p{margin:0;color:var(--mut)}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;border-left:2px solid var(--line);display:grid;gap:22px;max-width:640px}
+.steps li{counter-increment:s;position:relative;padding-left:34px;display:grid}.steps li::before{content:counter(s);position:absolute;left:-15px;top:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:2px solid var(--cy);display:grid;place-items:center;font-size:13px;color:var(--cy)}
+.steps span{color:var(--mut)}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}.links{list-style:none;padding:0;display:grid;gap:8px;color:var(--mut)}.links a{color:var(--cy)}
+form{display:grid;gap:16px;background:linear-gradient(180deg,#0b1428,#070d1b);border:1px solid var(--line);border-radius:18px;padding:28px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mut)}
+input,select,textarea{font:inherit;color:var(--tx);background:#050a16;border:1px solid #20335c;border-radius:10px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--cy);outline:0;box-shadow:0 0 0 3px #22d3ee22}
+small{color:#fb7185;min-height:0}.hp{position:absolute;left:-9999px;width:1px}.status{margin:0;min-height:22px}.status.ok{color:#4ade80}.status.err{color:#fb7185}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px max(20px,5vw);border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.bub{padding:10px 14px;border-radius:14px;max-width:88%;font-size:15px;white-space:pre-wrap}.bub.bot{background:#12244a}.bub.me{background:linear-gradient(135deg,#0e7490,#1d4ed8);align-self:flex-end}.bub.note{background:#3a2a05;color:#fde68a;font-size:13px;align-self:stretch;max-width:100%}
+@media(max-width:860px){.hero,.contact{grid-template-columns:1fr}.hero{min-height:0}.stage{height:380px}.burger{display:block;margin-left:auto}
+.nav .btn{display:none}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#05070d;padding:16px 24px;border-bottom:1px solid var(--line);margin:0}.nav nav.open{display:flex}}
+@media(max-width:480px){.code{width:190px}.tg{width:220px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.note{color:var(--mut);font-size:14px;max-width:720px}
+.work ul{margin:0 24px 24px;padding-left:18px;color:var(--mut);font-size:14px}
+.card.ex{gap:4px}.price.big{font-size:clamp(26px,4vw,38px)}
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}.calc>div{background:linear-gradient(180deg,#0b1428,#070d1b);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px;align-content:start}
+.result{border-color:#2b5bb5!important}
+fieldset.extras{border:1px solid #20335c;border-radius:12px;padding:12px 16px;margin:0;color:var(--mut)}fieldset legend{font-size:14px;padding:0 6px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:14px;color:var(--tx);cursor:pointer}.chk input{width:auto;margin-top:4px;accent-color:var(--cy)}.chk em{font-style:normal;color:var(--mut);margin-left:auto;white-space:nowrap}
+.seg{display:inline-flex;border:1px solid #20335c;border-radius:12px;padding:4px;margin-bottom:20px}.seg button{background:none;border:0;color:var(--mut);font:500 15px Onest;padding:9px 18px;border-radius:9px;cursor:pointer}.seg button.on{background:#12244a;color:var(--tx)}
+.ba{border:1px solid var(--line);border-radius:18px;padding:28px;max-width:720px;min-height:260px}
+.ba[data-state=before] .new,.ba[data-state=after] .old{display:none}
+.old{background:#e8e8d8;color:#222;font:15px "Times New Roman",serif;padding:16px;border-radius:6px}.old .ob{background:#c00;color:#ff0;font-weight:bold;padding:4px;text-align:center}.old h4{margin:10px 0;font-size:20px;color:#00c}.old a{color:#00e}.old table{border:1px solid #666;margin-top:10px;font-size:12px}.old td{border:1px solid #666;padding:2px 8px}
+.new h4{font:500 26px Unbounded,sans-serif;margin:0 0 10px}.new p{color:var(--mut);margin:0 0 18px}.new .cards{margin-top:20px}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+.nav nav a.on{color:var(--cy)}.nav nav{gap:18px}
+h1.h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:12px}
+.faq{display:grid;gap:10px;max-width:780px;margin-bottom:24px}.faq details{background:#0a1226;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.faq summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::after{content:"+";color:var(--cy);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--mut);margin:12px 0 0}.faq a,.prose a{color:var(--cy)}
+.prose{max-width:760px}.prose h3{font:500 18px Unbounded,sans-serif;margin:26px 0 8px}.prose p{color:var(--mut);margin:0}
+.flinks{display:flex;gap:18px;flex-wrap:wrap}.flinks a{color:var(--mut)}
+.err{min-height:50vh;display:grid;align-content:center;justify-items:start;gap:8px}
+.steps li b{font-weight:500}
+@media(max-width:1100px){.burger{display:block;margin-left:auto}.nav .btn{display:none}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#05070d;padding:16px 24px;border-bottom:1px solid var(--line);margin:0}.nav nav.open{display:flex}}
+
+.subh{font:500 18px Unbounded,sans-serif;margin:26px 0 14px}
+
+/* телефоны */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+h1,h2,h3{overflow-wrap:break-word}
+.grid,.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.hero>*,.contact>*,.calc>*,.calc label,form>*,fieldset{min-width:0}
+input,select,textarea{font-size:16px;min-width:0}
+.nojs [data-form],.nojs .burger,.nojs .code{display:none}
+@media(max-width:1100px){.nav nav{max-height:calc(100vh - 70px);overflow-y:auto}.nav nav a{padding:8px 0;font-size:17px}.nojs .nav{position:static;flex-wrap:wrap;gap:8px}.nojs .nav nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;gap:0 16px;padding:0;border:0}}
+@media(max-width:600px){.hero{padding:32px 0;gap:28px}.sec{padding:48px 0}.actions .btn{width:100%;text-align:center}.card,.calc>div,form{padding:20px}.calc .btn{text-align:center}.flinks{flex-direction:column;gap:10px}}
+@media(max-width:360px){h1.h2{font-size:24px}.hero h1{font-size:26px}.sec h2{font-size:23px}.stage{height:350px}.code{width:160px;font-size:11px}.chk{flex-wrap:wrap}.chk span{flex:1;min-width:0}.chk em{width:100%;padding-left:26px}}
+.hero{min-height:680px}.err{min-height:400px}
+/* всё меню на виду */
+@media(max-width:1100px){
+.nav{position:static;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:12px}
+.nav .burger{display:none}.nav .btn{display:inline-block}
+.nav .nav-none{display:none}
+.nav nav,.nojs .nav nav{display:flex;position:static;order:3;width:100%;flex-direction:row;flex-wrap:wrap;gap:6px;margin:0;padding:0;border:0;background:none;max-height:none;overflow:visible}
+.nav nav a,.nojs .nav nav a{flex:1 1 auto;text-align:center;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#0a1226}
+}
+/* компактно на телефоне */
+@media(max-width:600px){
+main{padding:0 12px}
+.hero{min-height:0;padding:24px 0;gap:20px}.hero h1{font-size:26px;margin-bottom:12px}.lead{font-size:16px;margin-bottom:18px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions .btn{padding:12px 6px;font-size:14px}
+.stage{height:300px}.code{top:24px;width:165px;font-size:11px;min-height:120px}.tg{left:12px;width:220px}
+.sec{padding:32px 0}.sec h2,h1.h2{font-size:22px}.sub{margin-bottom:18px}
+.grid,.grid.three{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid>:last-child:nth-child(odd){grid-column:1/-1}
+.card,.why>div{padding:14px;gap:6px;border-radius:14px}
+.card h3,.why h3{font-size:13px}.card p,.why p,.card .meta{font-size:13px;line-height:1.45}
+.price{font-size:15px}.price.big{font-size:28px}
+.card .btn{padding:10px 6px}
+.card .price{font-size:13.5px;white-space:nowrap}
+.faq details{padding:12px 14px}.steps{gap:14px}
+}
+@media(max-width:370px){.grid,.grid.three{grid-template-columns:minmax(0,1fr)}.card .price{font-size:18px}}
+/* переходы между разделами без JavaScript */
+.nojs .page{display:none}.nojs .page:target{display:block}
+.nojs main:not(:has(.page:target)) #home{display:block}
+.jsnote{display:none}.nojs .jsnote{display:block;margin:12px;padding:10px 14px;border-radius:10px;background:#3a2a05;color:#fde68a;font-size:14px}
+.cssc{display:none}.nojs .cssc{display:grid;counter-reset:mn mx}.nojs .calc:not(.cssc){display:none}
+.cssc .chk input{flex:none;width:18px;height:18px;margin-top:2px}.cssc .sum::after{content:counter(mn) "–" counter(mx) " BYN"}
+#c-landing:checked{counter-increment:mn 300 mx 600}
+.cssc:not(:has(#c-landing:checked)) .t-landing{display:none}
+#c-corp:checked{counter-increment:mn 1200 mx 2200}
+.cssc:not(:has(#c-corp:checked)) .t-corp{display:none}
+#c-redesign:checked{counter-increment:mn 100 mx 100}
+.cssc:not(:has(#c-redesign:checked)) .t-redesign{display:none}
+.cssc:has(#c-redesign:checked) .sum::after{content:"от " counter(mn) " BYN"}
+#c-bot-simple:checked{counter-increment:mn 100 mx 400}
+.cssc:not(:has(#c-bot-simple:checked)) .t-bot-simple{display:none}
+#c-bot-pro:checked{counter-increment:mn 700 mx 1700}
+.cssc:not(:has(#c-bot-pro:checked)) .t-bot-pro{display:none}
+#x0:checked{counter-increment:mn 50 mx 100}
+#x1:checked{counter-increment:mn 50 mx 150}
+#x2:checked{counter-increment:mn 50 mx 100}
+#x3:checked{counter-increment:mn 50 mx 100}
+#x4:checked{counter-increment:mn 100 mx 200}
+#x5:checked{counter-increment:mn 100 mx 250}
+#x6:checked{counter-increment:mn 30 mx 50}
+#x7:checked{counter-increment:mn 70 mx 150}
+#x8:checked{counter-increment:mn 50 mx 100}
+#x9:checked{counter-increment:mn 50 mx 100}
+#x10:checked{counter-increment:mn 100 mx 200}
+#x11:checked{counter-increment:mn 80 mx 100}
+#x12:checked{counter-increment:mn 100 mx 200}
+.cssc:has(#c-landing:checked) .x-bot{display:none}
+.cssc:has(#c-corp:checked) .x-bot{display:none}
+.cssc:has(#c-redesign:checked) .x-bot{display:none}
+.cssc:has(#c-bot-simple:checked) .x-web{display:none}
+.cssc:has(#c-bot-pro:checked) .x-web{display:none}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">Buznes<b>lab</b></a>
+  <nav id="menu">
+    <a href="#home" data-p="home">Главная</a><a href="#services" data-p="services">Услуги</a><a href="#about" data-p="about">О нас</a><a href="#process" data-p="process">Как мы работаем</a><a href="#calculator" data-p="calculator">Калькулятор</a><a href="#faq" data-p="faq">Вопросы</a><a href="#contacts" data-p="contacts">Контакты</a>
+  </nav>
+  <a class="btn small" href="#contacts">Обсудить проект</a>
+  <button class="burger" aria-label="Меню" aria-expanded="false" id="burger"><span></span><span></span></button>
+</header>
+<main><p class="jsnote">Чтобы работала форма заявки, откройте сайт в Chrome или Safari.</p><div class="page" id="home" data-page="home"><section class="hero">
+  <div class="hero-text">
+    <h1>Создаём цифровые решения для вашего бизнеса</h1>
+    <p class="lead">Buzneslab делает сайты и Telegram-боты для бизнеса в Беларуси. Цены и сроки называем заранее, работу начинаем после согласования.</p>
+    <div class="actions"><a class="btn" href="#contacts">Обсудить проект</a><a class="btn ghost" href="#services">Наши услуги</a></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>ваш-бизнес.by</span></div>
+      <div class="screen"><div class="sk h"></div><div class="sk l w70"></div><div class="sk l w50"></div><div class="sk btnsk"></div><div class="cards"><div class="sk c"></div><div class="sk c"></div><div class="sk c"></div></div></div></div>
+    <pre class="code" id="code"></pre>
+    <div class="tg"><div class="msg in">Хочу записаться на вторник</div><div class="msg out">Готово! Запись на вт, 15:00 ✓</div></div>
+  </div>
+</section>
+<section class="sec"><h2>Услуги</h2><p class="sub">Цены в белорусских рублях, итог согласуем после обсуждения задачи.</p><div class="grid" data-services="short"><article class="card"><h3>Лендинг</h3><div class="price">300–600 BYN</div><div class="meta">Срок: 7–12 дней</div><p>Одностраничный адаптивный сайт с формой заявки.</p><a class="btn small" href="#contacts" data-order="Лендинг">Заказать</a></article><article class="card"><h3>Корпоративный сайт</h3><div class="price">1 200–2 200 BYN</div><div class="meta">Срок: 12–20 дней</div><p>Сайт на 5–8 страниц.</p><a class="btn small" href="#contacts" data-order="Корпоративный сайт">Заказать</a></article><article class="card"><h3>Редизайн сайта</h3><div class="price">от 100 BYN</div><div class="meta">Срок: 7–15 дней</div><p>Обновим внешний вид или исправим ошибки существующего сайта.</p><a class="btn small" href="#contacts" data-order="Редизайн сайта">Заказать</a></article><article class="card"><h3>Простой Telegram-бот</h3><div class="price">100–400 BYN</div><div class="meta">Срок: 5–10 дней</div><p>Меню, FAQ, приём заявок.</p><a class="btn small" href="#contacts" data-order="Простой Telegram-бот">Заказать</a></article><article class="card"><h3>Telegram-бот с бронированием</h3><div class="price">700–1 700 BYN</div><div class="meta">Срок: 9–19 дней</div><p>Бронирование, каталог и уведомления.</p><a class="btn small" href="#contacts" data-order="Telegram-бот с бронированием">Заказать</a></article></div><p><a class="btn ghost" href="#services">Подробнее об услугах</a></p></section>
+<section class="sec"><h2>Почему Buzneslab</h2><div class="grid three why" data-why><div><h3>Индивидуальный подход</h3><p>Разбираем задачу вашего бизнеса, а не подставляем шаблон.</p></div><div><h3>Понятные цены</h3><p>Цены и сроки указаны на сайте заранее.</p></div><div><h3>Согласование до разработки</h3><p>Стоимость, сроки и требования фиксируем до начала работы.</p></div><div><h3>Согласованные сроки</h3><p>Называем реальные сроки и придерживаемся их.</p></div><div><h3>Современный дизайн</h3><p>Аккуратный адаптивный интерфейс.</p></div><div><h3>Удобство для клиентов</h3><p>Просто выбрать услугу и оставить заявку.</p></div></div></section>
+<section class="sec"><h2>Дополнительные возможности</h2><p class="sub">Заказываются отдельно, в цену основной услуги не входят.</p><div class="grid three" data-extras><article class="card ex"><h3>Подключение домена и хостинга</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Наполнение сайта текстами и изображениями</h3><div class="price">50–150 BYN</div></article><article class="card ex"><h3>Дополнительная страница</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Форма заявки с отправкой в Telegram</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Онлайн-калькулятор стоимости</h3><div class="price">100–200 BYN</div></article><article class="card ex"><h3>Мультиязычность сайта</h3><div class="price">100–250 BYN</div></article><article class="card ex"><h3>Интеграция Google Maps</h3><div class="price">30–50 BYN</div></article><article class="card ex"><h3>Базовая SEO-настройка</h3><div class="price">70–150 BYN</div></article></div><p class="note">Домен и хостинг бесплатно не предоставляются. Сторонние сервисы и продление домена и хостинга оплачивает клиент.</p></section>
+<section class="sec"><h2>Как мы работаем</h2><ol class="steps" data-steps="short"><li><b>Клиент оставляет заявку</b></li><li><b>Обсуждаем задачу</b></li><li><b>Согласовываем стоимость, сроки и требования</b></li><li><b>Клиент вносит предоплату</b></li><li><b>Начинается разработка</b></li><li><b>Клиент проверяет результат</b></li><li><b>Вносятся согласованные исправления</b></li><li><b>Передаётся готовый проект</b></li></ol><p><a class="btn ghost" href="#process">Подробнее</a></p></section>
+<section class="sec"><h2>Частые вопросы</h2>
+  <div class="faq">
+  <details><summary>Сколько стоит создание сайта?</summary><p>Лендинг стоит 300–600 BYN, корпоративный сайт — 1 200–2 200 BYN. Точную сумму называем после обсуждения задачи.</p></details>
+  <details><summary>Сколько времени занимает разработка?</summary><p>Лендинг — 7–12 дней, корпоративный сайт — 12–20 дней, Telegram-бот — от 5 до 19 дней в зависимости от типа.</p></details>
+  <details><summary>Как оставить заявку?</summary><p>Заполните форму ниже. Мы свяжемся с вами по указанному контакту.</p></details>
+  </div><p><a class="btn ghost" href="#faq">Все вопросы</a></p></section>
+<section class="sec contact"><div><h2>Обсудить проект</h2><p class="sub">Расскажите о задаче — вернёмся с предложением по срокам и стоимости.</p><ul class="links" data-links><li>Viber: <a href="viber://chat?number=%2B375444157358">Написать на +375 44 415 73 58</a></li></ul></div><div data-form></div></section>
+</div><div class="page" id="services" data-page="services"><section class="sec"><h1 class="h2">Услуги и цены</h1><p class="sub">Цены указаны в белорусских рублях (BYN). Итоговая стоимость согласуется после обсуждения задачи, ниже минимальной цены услуги она не бывает.</p><div class="grid" data-services="full"><article class="card"><h3>Лендинг</h3><div class="price">300–600 BYN</div><div class="meta">Срок: 7–12 дней</div><p>Одностраничный адаптивный сайт с формой заявки.</p><p class="meta">Что входит: одна страница, адаптивная вёрстка, форма заявки.</p><a class="btn small" href="#contacts" data-order="Лендинг">Заказать</a></article><article class="card"><h3>Корпоративный сайт</h3><div class="price">1 200–2 200 BYN</div><div class="meta">Срок: 12–20 дней</div><p>Сайт на 5–8 страниц.</p><p class="meta">Что входит: сайт на 5–8 страниц, адаптивная вёрстка.</p><a class="btn small" href="#contacts" data-order="Корпоративный сайт">Заказать</a></article><article class="card"><h3>Редизайн сайта</h3><div class="price">от 100 BYN</div><div class="meta">Срок: 7–15 дней</div><p>Обновим внешний вид или исправим ошибки существующего сайта.</p><p class="meta">Что входит: обновление внешнего вида или исправление существующего сайта; объём уточняем после просмотра сайта.</p><a class="btn small" href="#contacts" data-order="Редизайн сайта">Заказать</a></article><article class="card"><h3>Простой Telegram-бот</h3><div class="price">100–400 BYN</div><div class="meta">Срок: 5–10 дней</div><p>Меню, FAQ, приём заявок.</p><p class="meta">Что входит: меню, FAQ, приём заявок.</p><a class="btn small" href="#contacts" data-order="Простой Telegram-бот">Заказать</a></article><article class="card"><h3>Telegram-бот с бронированием</h3><div class="price">700–1 700 BYN</div><div class="meta">Срок: 9–19 дней</div><p>Бронирование, каталог и уведомления.</p><p class="meta">Что входит: бронирование, каталог, уведомления.</p><a class="btn small" href="#contacts" data-order="Telegram-бот с бронированием">Заказать</a></article></div></section>
+<section class="sec"><h2>Дополнительные возможности</h2><p class="sub">Необязательные опции. Их можно заказать вместе с основным проектом, в его стоимость они не включаются автоматически.</p><h3 class="subh">Для сайтов</h3><div class="grid three" data-extras><article class="card ex"><h3>Подключение домена и хостинга</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Наполнение сайта текстами и изображениями</h3><div class="price">50–150 BYN</div></article><article class="card ex"><h3>Дополнительная страница</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Форма заявки с отправкой в Telegram</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Онлайн-калькулятор стоимости</h3><div class="price">100–200 BYN</div></article><article class="card ex"><h3>Мультиязычность сайта</h3><div class="price">100–250 BYN</div></article><article class="card ex"><h3>Интеграция Google Maps</h3><div class="price">30–50 BYN</div></article><article class="card ex"><h3>Базовая SEO-настройка</h3><div class="price">70–150 BYN</div></article></div><h3 class="subh">Для Telegram-ботов</h3><div class="grid three" data-extras="bot"><article class="card ex"><h3>Интеграция с Google Sheets</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Уведомления администратору</h3><div class="price">50–100 BYN</div></article><article class="card ex"><h3>Каталог товаров или услуг</h3><div class="price">100–200 BYN</div></article><article class="card ex"><h3>Мультиязычность бота</h3><div class="price">80–100 BYN</div></article><article class="card ex"><h3>Интеграция с внешним API</h3><div class="price">100–200 BYN</div></article></div>
+<p class="note">Домен и хостинг бесплатно не предоставляются. Сторонние сервисы, а также продление домена и хостинга оплачивает клиент. Базовая SEO-настройка не гарантирует конкретных позиций в поиске.</p>
+<p><a class="btn" href="#calculator">Рассчитать стоимость</a></p></section>
+</div><div class="page" id="about" data-page="about"><section class="sec"><h1 class="h2">О нас</h1><p class="sub">Buzneslab — агентство, которое делает сайты и Telegram-ботов для бизнеса в Беларуси. Мы строим работу на понятных условиях: сначала обсуждаем задачу и цену, потом начинаем разработку.</p>
+<div class="grid three why" data-why="long"><div><h3>Индивидуальный подход</h3><p>Сначала разбираемся, чем занимается ваш бизнес и что должен делать сайт или бот, и только потом предлагаем решение.</p></div><div><h3>Понятные цены</h3><p>Прайс опубликован на сайте, дополнительные функции считаются отдельно и не добавляются в цену незаметно.</p></div><div><h3>Согласование до разработки</h3><p>Работу начинаем после согласования условий и предоплаты, чтобы не было сюрпризов.</p></div><div><h3>Согласованные сроки</h3><p>Срок называем диапазоном и уточняем после обсуждения задачи. Обещаем только то, что можем выполнить.</p></div><div><h3>Современный дизайн</h3><p>Сайт одинаково удобен на телефоне, планшете и компьютере и вызывает доверие у клиентов.</p></div><div><h3>Удобство для клиентов</h3><p>Калькулятор и понятные страницы помогают быстро разобраться в услугах и связаться с нами.</p></div></div>
+<p><a class="btn" href="#contacts">Обсудить проект</a></p></section>
+</div><div class="page" id="process" data-page="process"><section class="sec"><h1 class="h2">Как мы работаем</h1><p class="sub">Условия: предоплата 50% и два раунда правок.</p><ol class="steps" data-steps="full"><li><b>Клиент оставляет заявку</b><span>Через форму на сайте.</span></li><li><b>Обсуждаем задачу</b><span>Уточняем цели, содержание и нужные функции.</span></li><li><b>Согласовываем стоимость, сроки и требования</b><span>Фиксируем условия до начала работы.</span></li><li><b>Клиент вносит предоплату</b><span>Предоплата составляет 50%.</span></li><li><b>Начинается разработка</b><span>Работаем после подтверждённой предоплаты.</span></li><li><b>Клиент проверяет результат</b><span>Вы смотрите готовую работу.</span></li><li><b>Вносятся согласованные исправления</b><span>В работу входят два раунда правок.</span></li><li><b>Передаётся готовый проект</b><span>Передаём результат и необходимые материалы.</span></li></ol>
+<p class="note">Заказ считается принятым только после согласования условий и подтверждённой предоплаты. До этого разработка не начинается.</p>
+<p><a class="btn" href="#contacts">Оставить заявку</a></p></section>
+</div><div class="page" id="calculator" data-page="calculator"><section class="sec"><h1 class="h2">Калькулятор стоимости</h1><p class="sub">Выберите услугу — увидите предварительный диапазон цены и срок выполнения. Дополнительные опции доступны для отдельных услуг.</p>
+<div class="calc cssc"><div><fieldset class="extras"><legend>Основная услуга</legend><label class="chk"><input type="radio" name="csvc" id="c-landing" checked><span>Лендинг</span></label><label class="chk"><input type="radio" name="csvc" id="c-corp"><span>Корпоративный сайт</span></label><label class="chk"><input type="radio" name="csvc" id="c-redesign"><span>Редизайн сайта</span></label><label class="chk"><input type="radio" name="csvc" id="c-bot-simple"><span>Простой Telegram-бот</span></label><label class="chk"><input type="radio" name="csvc" id="c-bot-pro"><span>Telegram-бот с бронированием</span></label></fieldset><fieldset class="extras"><legend>Дополнительные функции</legend><label class="chk x-web"><input type="checkbox" id="x0"><span>Подключение домена и хостинга</span><em>50–100 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x1"><span>Наполнение сайта текстами и изображениями</span><em>50–150 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x2"><span>Дополнительная страница</span><em>50–100 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x3"><span>Форма заявки с отправкой в Telegram</span><em>50–100 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x4"><span>Онлайн-калькулятор стоимости</span><em>100–200 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x5"><span>Мультиязычность сайта</span><em>100–250 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x6"><span>Интеграция Google Maps</span><em>30–50 BYN</em></label><label class="chk x-web"><input type="checkbox" id="x7"><span>Базовая SEO-настройка</span><em>70–150 BYN</em></label><label class="chk x-bot"><input type="checkbox" id="x8"><span>Интеграция с Google Sheets</span><em>50–100 BYN</em></label><label class="chk x-bot"><input type="checkbox" id="x9"><span>Уведомления администратору</span><em>50–100 BYN</em></label><label class="chk x-bot"><input type="checkbox" id="x10"><span>Каталог товаров или услуг</span><em>100–200 BYN</em></label><label class="chk x-bot"><input type="checkbox" id="x11"><span>Мультиязычность бота</span><em>80–100 BYN</em></label><label class="chk x-bot"><input type="checkbox" id="x12"><span>Интеграция с внешним API</span><em>100–200 BYN</em></label></fieldset></div><div class="result"><span class="meta">Предварительная стоимость</span><div class="price big sum"></div><p class="meta t t-landing">Срок основной услуги: 7–12 дней.</p><p class="meta t t-corp">Срок основной услуги: 12–20 дней.</p><p class="meta t t-redesign">Срок основной услуги: 7–15 дней.</p><p class="meta t t-bot-simple">Срок основной услуги: 5–10 дней.</p><p class="meta t t-bot-pro">Срок основной услуги: 9–19 дней.</p><p class="note">Расчёт предварительный. Итоговая стоимость зависит от сложности и объёма проекта и подтверждается после обсуждения задачи.</p><a class="btn" href="#contacts">Оставить заявку на расчёт</a></div></div>
+<div class="calc">
+  <div><label>Основная услуга<select id="calcService"></select></label><fieldset class="extras"><legend>Дополнительные функции</legend><div id="calcExtras"></div></fieldset></div>
+  <div class="result"><span class="meta">Предварительная стоимость</span><div class="price big" id="calcPrice"></div><p id="calcTime" class="meta"></p>
+    <p class="note" id="calcUnpriced" hidden></p>
+    <p class="note">Расчёт предварительный. Итоговая стоимость зависит от сложности и объёма проекта и подтверждается после обсуждения задачи.</p>
+    <a class="btn" id="calcSend" href="#contacts">Оставить заявку на расчёт</a></div>
+</div></section>
+</div><div class="page" id="faq" data-page="faq"><section class="sec"><h1 class="h2">Частые вопросы</h1><div class="faq">
+<details><summary>Сколько стоит создание сайта?</summary><p>Лендинг — 300–600 BYN, корпоративный сайт — 1 200–2 200 BYN, редизайн — от 100 BYN. Итог зависит от объёма и сложности и подтверждается после обсуждения. Предварительный расчёт можно сделать в <a href="#calculator">калькуляторе</a>.</p></details>
+<details><summary>Сколько времени занимает разработка?</summary><p>Лендинг — 7–12 дней, корпоративный сайт — 12–20 дней, редизайн — 7–15 дней, простой Telegram-бот — 5–10 дней, бот с бронированием — 9–19 дней. Сроки согласуем до начала работы.</p></details>
+<details><summary>Как происходит оплата?</summary><p>Предоплата составляет 50%, её вносят после согласования условий. Разработка начинается после подтверждённой предоплаты. Способ оплаты сообщаем при согласовании заказа.</p></details>
+<details><summary>Нужен ли мне домен?</summary><p>Чтобы сайт был доступен по своему адресу, нужны домен и хостинг. Мы можем помочь с подключением за 50–100 BYN. Сами домен и хостинг, их продление и сторонние сервисы оплачивает клиент, бесплатно мы их не предоставляем.</p></details>
+<details><summary>Кто предоставляет материалы?</summary><p>Тексты и изображения обычно предоставляет клиент. Если материалов нет, можно заказать наполнение сайта текстами и изображениями за 50–150 BYN.</p></details>
+<details><summary>Можно ли изменить дизайн?</summary><p>Да. В работу входят два раунда правок, их согласовываем после того, как вы посмотрите результат.</p></details>
+<details><summary>Можно ли заказать Telegram-бота?</summary><p>Да. Простой бот с меню, FAQ и приёмом заявок стоит 100–400 BYN. Бот с бронированием, каталогом и уведомлениями — 700–1 700 BYN.</p></details>
+<details><summary>Как оставить заявку?</summary><p>Заполните форму на странице <a href="#contacts">«Контакты»</a>. Мы свяжемся с вами по указанному контакту.</p></details>
+<details><summary>Что входит в стоимость?</summary><p>Работа по выбранной основной услуге в согласованном объёме и два раунда правок. Дополнительные возможности, домен, хостинг и сторонние сервисы в стоимость не входят.</p></details>
+<details><summary>Можно ли заказать дополнительные функции?</summary><p>Да, список с ценами есть на странице <a href="#services">«Услуги»</a>. Их можно добавить к основному проекту, они оплачиваются отдельно.</p></details>
+</div></section>
+</div><div class="page" id="contacts" data-page="contacts"><section class="sec contact"><div><h1 class="h2">Контакты</h1><p class="sub">Оставьте заявку — мы свяжемся с вами по указанному контакту.</p><ul class="links" data-links><li>Viber: <a href="viber://chat?number=%2B375444157358">Написать на +375 44 415 73 58</a></li></ul></div><div data-form></div></section>
+</div><div class="page" id="privacy" data-page="privacy"><section class="sec prose"><h1 class="h2">Политика конфиденциальности</h1>
+<h3>Кто обрабатывает данные</h3><p>Данные обрабатывает агентство «Buzneslab» (Республика Беларусь). Связаться по вопросам данных можно по адресу <span data-email>указанному на странице «Контакты»</span>.</p>
+<h3>Какие данные мы получаем</h3><p>Имя, телефон или Telegram, выбранные услуги и функции, описание проекта — то, что вы вводите в форму заявки.</p>
+<h3>Для чего</h3><p>Чтобы ответить на заявку, обсудить проект и сделать предварительный расчёт. Данные не используются для рассылок без вашего отдельного согласия.</p>
+<h3>Кому передаются данные</h3><p>Для доставки заявок на электронную почту используется внешний сервис FormSubmit (formsubmit.co): введённые в форму данные передаются этому сервису для отправки письма на адрес агентства. Перед отправкой заявки ознакомьтесь с политикой конфиденциальности FormSubmit. Шрифты загружаются с серверов Google, поэтому при открытии страницы ваш IP-адрес виден этому сервису.</p>
+<h3>Ваши права</h3><p>Вы можете запросить сведения о своих данных, их изменение или удаление и отозвать согласие, написав нам. Права определены Законом Республики Беларусь «О защите персональных данных».</p>
+<h3>Cookie</h3><p>Сайт не использует cookie и аналитические сервисы.</p></section>
+</div><div class="page" id="terms" data-page="terms"><section class="sec prose"><h1 class="h2">Условия обработки персональных данных</h1>
+<h3>Согласие</h3><p>Отправляя форму на сайте, вы отмечаете согласие на обработку указанных данных. Без согласия форма не отправляется.</p>
+<h3>Цели</h3><p>Обработка заявки, связь с вами по теме проекта, предварительный расчёт стоимости и сроков.</p>
+<h3>Состав данных</h3><p>Имя, контакт для связи (телефон или Telegram), выбранные услуги и функции, описание проекта.</p>
+<h3>Передача через внешний сервис</h3><p>Для отправки заявки на почту данные формы передаются сервису FormSubmit (formsubmit.co). Нажимая кнопку отправки, вы подтверждаете, что ознакомились с этим способом передачи данных и политикой конфиденциальности сервиса.</p>
+<h3>Срок обработки</h3><p>Данные хранятся, пока это нужно для обработки заявки и выполнения договорённостей, затем удаляются или обезличиваются.</p>
+<h3>Отзыв согласия</h3><p>Согласие можно отозвать, написав на <span data-email>указанному на странице «Контакты»</span>. После этого мы прекратим обработку и удалим данные, если закон не требует иного.</p>
+<p>Подробнее — в <a href="#privacy">политике конфиденциальности</a>.</p></section>
+</div><div class="page" id="notfound" data-page="notfound"><section class="sec err"><h1 class="h2">Страница не найдена</h1><p class="sub">Такой страницы нет или она переехала. Вернитесь на главную или выберите раздел в меню.</p><a class="btn" href="#home">На главную</a></section>
+</div></main>
+<footer>
+  <span>© <span id="year"></span> Buzneslab, Республика Беларусь</span>
+  <span class="flinks"><a href="#privacy">Политика конфиденциальности</a><a href="#terms">Обработка персональных данных</a><a href="#contacts">Контакты</a></span>
+</footer>
+<script>window.PREVIEW_CFG={"services":[{"id":"landing","name":"Лендинг","price":"300–600 BYN","time":"7–12 дней","desc":"Одностраничный адаптивный сайт с формой заявки.","min":300,"max":600,"inc":"одна страница, адаптивная вёрстка, форма заявки"},{"id":"corp","name":"Корпоративный сайт","price":"1 200–2 200 BYN","time":"12–20 дней","desc":"Сайт на 5–8 страниц.","min":1200,"max":2200,"inc":"сайт на 5–8 страниц, адаптивная вёрстка"},{"id":"redesign","name":"Редизайн сайта","price":"от 100 BYN","time":"7–15 дней","desc":"Обновим внешний вид или исправим ошибки существующего сайта.","min":100,"max":100,"open":true,"inc":"обновление внешнего вида или исправление существующего сайта; объём уточняем после просмотра сайта"},{"id":"bot-simple","name":"Простой Telegram-бот","price":"100–400 BYN","time":"5–10 дней","desc":"Меню, FAQ, приём заявок.","min":100,"max":400,"inc":"меню, FAQ, приём заявок"},{"id":"bot-pro","name":"Telegram-бот с бронированием","price":"700–1 700 BYN","time":"9–19 дней","desc":"Бронирование, каталог и уведомления.","min":700,"max":1700,"inc":"бронирование, каталог, уведомления"}],"extras":[{"name":"Подключение домена и хостинга","min":50,"max":100,"price":"50–100 BYN","for":["landing","corp","redesign"]},{"name":"Наполнение сайта текстами и изображениями","min":50,"max":150,"price":"50–150 BYN","for":["landing","corp","redesign"]},{"name":"Дополнительная страница","min":50,"max":100,"price":"50–100 BYN","for":["landing","corp","redesign"]},{"name":"Форма заявки с отправкой в Telegram","min":50,"max":100,"price":"50–100 BYN","for":["landing","corp","redesign"]},{"name":"Онлайн-калькулятор стоимости","min":100,"max":200,"price":"100–200 BYN","for":["landing","corp","redesign"]},{"name":"Мультиязычность сайта","min":100,"max":250,"price":"100–250 BYN","for":["landing","corp","redesign"]},{"name":"Интеграция Google Maps","min":30,"max":50,"price":"30–50 BYN","for":["landing","corp","redesign"]},{"name":"Базовая SEO-настройка","min":70,"max":150,"price":"70–150 BYN","for":["landing","corp","redesign"]},{"name":"Интеграция с Google Sheets","min":50,"max":100,"price":"50–100 BYN","for":["bot-simple","bot-pro"]},{"name":"Уведомления администратору","min":50,"max":100,"price":"50–100 BYN","for":["bot-simple","bot-pro"]},{"name":"Каталог товаров или услуг","min":100,"max":200,"price":"100–200 BYN","for":["bot-simple","bot-pro"]},{"name":"Мультиязычность бота","min":80,"max":100,"price":"80–100 BYN","for":["bot-simple","bot-pro"]},{"name":"Интеграция с внешним API","min":100,"max":200,"price":"100–200 BYN","for":["bot-simple","bot-pro"]}],"contacts":{}};</script><script>const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fmt = n => n.toLocaleString('ru-RU');
+const PREVIEW = location.protocol === 'file:';
+let cfg = window.PREVIEW_CFG;
+
+const WHY = [
+  ['Индивидуальный подход', 'Разбираем задачу вашего бизнеса, а не подставляем шаблон.', 'Сначала разбираемся, чем занимается ваш бизнес и что должен делать сайт или бот, и только потом предлагаем решение.'],
+  ['Понятные цены', 'Цены и сроки указаны на сайте заранее.', 'Прайс опубликован на сайте, дополнительные функции считаются отдельно и не добавляются в цену незаметно.'],
+  ['Согласование до разработки', 'Стоимость, сроки и требования фиксируем до начала работы.', 'Работу начинаем после согласования условий и предоплаты, чтобы не было сюрпризов.'],
+  ['Согласованные сроки', 'Называем реальные сроки и придерживаемся их.', 'Срок называем диапазоном и уточняем после обсуждения задачи. Обещаем только то, что можем выполнить.'],
+  ['Современный дизайн', 'Аккуратный адаптивный интерфейс.', 'Сайт одинаково удобен на телефоне, планшете и компьютере и вызывает доверие у клиентов.'],
+  ['Удобство для клиентов', 'Просто выбрать услугу и оставить заявку.', 'Калькулятор и понятные страницы помогают быстро разобраться в услугах и связаться с нами.']
+];
+const STEPS = [
+  ['Клиент оставляет заявку', 'Через форму на сайте.'],
+  ['Обсуждаем задачу', 'Уточняем цели, содержание и нужные функции.'],
+  ['Согласовываем стоимость, сроки и требования', 'Фиксируем условия до начала работы.'],
+  ['Клиент вносит предоплату', 'Предоплата составляет 50%.'],
+  ['Начинается разработка', 'Работаем после подтверждённой предоплаты.'],
+  ['Клиент проверяет результат', 'Вы смотрите готовую работу.'],
+  ['Вносятся согласованные исправления', 'В работу входят два раунда правок.'],
+  ['Передаётся готовый проект', 'Передаём результат и необходимые материалы.']
+];
+
+// предзаполнение формы (из карточек услуг и калькулятора)
+let mem = null;
+const getPre = () => { if (mem) return mem; try { return JSON.parse(sessionStorage.getItem('prefill') || 'null'); } catch { return null; } };
+const setPre = v => { mem = v; try { sessionStorage.setItem('prefill', JSON.stringify(v)); } catch { } };
+const clearPre = () => { mem = null; try { sessionStorage.removeItem('prefill'); } catch { } };
+const go = p => { location.hash = p === '/' ? 'home' : p.replace(/^\//, ''); };
+function syncExtras(f) {
+  const s = cfg.services.find(x => x.name === f.elements.service.value);
+  $$('label[data-for]', f).forEach(l => { const ok = !s || l.dataset.for.split(' ').includes(s.id); l.hidden = !ok; if (!ok) $('input', l).checked = false; });
+  const extraBox = $('fieldset.extras', f); if (extraBox) extraBox.hidden = !$$('label[data-for]', extraBox).some(l => !l.hidden);
+}
+function applyPrefill() {
+  const p = getPre(); if (!p) return;
+  $$('form.lead').forEach(f => {
+    if (p.service) f.elements.service.value = p.service;
+    if (p.extras) $$('[name=extra]', f).forEach(c => c.checked = p.extras.includes(c.value));
+    if (p.task) f.elements.task.value = p.task;
+    syncExtras(f);
+  });
+}
+
+const formHtml = () => `<form class="lead" novalidate>
+  <label>Имя<input name="name" autocomplete="name"><small data-for="name"></small></label>
+  <label>Телефон или Telegram<input name="contact" placeholder="+375… или @username"><small data-for="contact"></small></label>
+  <label>Интересующая услуга<select name="service"><option value="">Пока не знаю</option>${cfg.services.map(s => `<option>${esc(s.name)}</option>`).join('')}</select></label>
+  <fieldset class="extras"><legend>Желаемые дополнительные функции</legend>${cfg.extras.map(e => `<label class="chk" data-for="${esc(e.for.join(' '))}"><input type="checkbox" name="extra" value="${esc(e.name)}"><span>${esc(e.name)}</span><em>${esc(e.price)}</em></label>`).join('')}</fieldset>
+  <label>Описание проекта<textarea name="task" rows="4"></textarea><small data-for="task"></small></label>
+  <label class="chk"><input type="checkbox" name="consent"><span>Согласен на обработку персональных данных. <a href="#terms">Условия</a> и <a href="#privacy">политика конфиденциальности</a></span></label><small data-for="consent"></small>
+  <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn" type="submit">Отправить заявку</button><p class="status" role="status"></p></form>`;
+
+function render() {
+  $$('[data-services]').forEach(el => el.innerHTML = cfg.services.map(s => `<article class="card"><h3>${esc(s.name)}</h3><div class="price">${esc(s.price)}</div><div class="meta">Срок: ${esc(s.time)}</div><p>${esc(s.desc)}</p>${el.dataset.services === 'full' ? `<p class="meta">Что входит: ${esc(s.inc)}.</p>` : ''}<a class="btn small" href="#contacts" data-order="${esc(s.name)}">Заказать</a></article>`).join(''));
+  $$('[data-extras]').forEach(el => el.innerHTML = cfg.extras.filter(e => el.dataset.extras === 'bot' ? e.min != null && !e.for.includes('landing') : e.for.includes('landing')).map(e => `<article class="card ex"><h3>${esc(e.name)}</h3><div class="price">${esc(e.price)}</div></article>`).join(''));
+  $$('[data-why]').forEach(el => el.innerHTML = WHY.map(w => `<div><h3>${w[0]}</h3><p>${w[el.dataset.why === 'long' ? 2 : 1]}</p></div>`).join(''));
+  $$('[data-steps]').forEach(el => el.innerHTML = STEPS.map(s => `<li><b>${s[0]}</b>${el.dataset.steps === 'full' ? `<span>${s[1]}</span>` : ''}</li>`).join(''));
+  const c = cfg.contacts, items = [];
+  if (c.email) items.push(`E-mail: <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`);
+  items.push(`Viber: <a href="viber://chat?number=%2B375444157358">Написать на +375 44 415 73 58</a>`);
+  if (c.telegram) items.push(`Telegram: <a href="https://t.me/${esc(c.telegram.replace('@', ''))}" target="_blank" rel="noopener">${esc(c.telegram)}</a>`);
+  $$('[data-links]').forEach(el => el.innerHTML = items.length ? items.map(i => `<li>${i}</li>`).join('') : '<li>Оставьте заявку в форме — мы свяжемся с вами.</li>');
+  $$('[data-email]').forEach(el => el.innerHTML = c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : 'указанному на странице «Контакты»');
+  $$('[data-form]').forEach(el => el.innerHTML = formHtml());
+  if ($('#calcService')) initCalc();
+  $$('form.lead').forEach(syncExtras);
+  applyPrefill();
+}
+
+function initCalc() {
+  $('#calcService').innerHTML = cfg.services.map(s => `<option value="${s.id}">${esc(s.name)}</option>`).join('');
+  const drawExtras = () => {
+    const id = $('#calcService').value;
+    const available = cfg.extras.map((e, i) => [e, i]).filter(([e]) => e.for.includes(id));
+    $('#calcExtras').innerHTML = available.map(([e, i]) => `<label class="chk"><input type="checkbox" class="cx" value="${i}"><span>${esc(e.name)}</span><em>${esc(e.price)}</em></label>`).join('');
+    $('.calc:not(.cssc) fieldset.extras').hidden = available.length === 0;
+  };
+  const state = () => {
+    const s = cfg.services.find(x => x.id === $('#calcService').value);
+    const sel = $$('.cx:checked').map(x => cfg.extras[x.value]), priced = sel.filter(e => e.min != null), unpriced = sel.filter(e => e.min == null);
+    const min = s.min + priced.reduce((a, e) => a + e.min, 0), max = s.max + priced.reduce((a, e) => a + e.max, 0);
+    return { s, sel, unpriced, price: s.open ? `от ${fmt(min)} BYN` : `${fmt(min)}–${fmt(max)} BYN` };
+  };
+  const calc = () => {
+    const r = state(), n = $('#calcUnpriced');
+    $('#calcPrice').textContent = r.price;
+    $('#calcTime').textContent = `Срок основной услуги: ${r.s.time}. Сроки дополнительных опций уточняются при обсуждении.`;
+    n.hidden = !r.unpriced.length;
+    n.textContent = r.unpriced.length ? `Не включено в расчёт, стоимость определим после обсуждения: ${r.unpriced.map(e => e.name).join(', ')}.` : '';
+  };
+  $('.calc:not(.cssc)').addEventListener('change', e => { if (e.target.id === 'calcService') drawExtras(); calc(); });
+  drawExtras(); calc();
+  $('#calcSend').addEventListener('click', e => {
+    e.preventDefault(); const r = state(), names = r.sel.map(x => x.name);
+    setPre({ service: r.s.name, extras: names, task: `Расчёт из калькулятора: ${r.s.name}${names.length ? ', опции: ' + names.join(', ') : ''}. Предварительная стоимость: ${r.price}.${r.unpriced.length ? ' Без цены (стоимость уточняется): ' + r.unpriced.map(x => x.name).join(', ') + '.' : ''} Срок основной услуги: ${r.s.time}.` });
+    go('/contacts');
+  });
+}
+
+document.addEventListener('change', e => { if (e.target.name === 'service') syncExtras(e.target.form); });
+document.addEventListener('click', e => { const a = e.target.closest('[data-order]'); if (a) setPre({ service: a.dataset.order }); });
+
+// отправка заявок
+document.addEventListener('submit', async e => {
+  const f = e.target; if (!f.classList.contains('lead')) return;
+  e.preventDefault();
+  const el = f.elements, st = $('.status', f), btn = $('button[type=submit]', f);
+  const d = { name: el.name.value, contact: el.contact.value, service: el.service.value, task: el.task.value, website: el.website.value, consent: el.consent.checked, extras: $$('[name=extra]:checked', f).map(x => x.value) };
+  const errs = {};
+  if (d.name.trim().length < 2) errs.name = 'Укажите имя';
+  if (d.contact.trim().length < 5) errs.contact = 'Укажите телефон или Telegram';
+  if (d.task.trim().length < 10) errs.task = 'Опишите задачу хотя бы в двух словах';
+  if (!d.consent) errs.consent = 'Нужно согласие на обработку данных';
+  const show = er => $$('small[data-for]', f).forEach(s => s.textContent = er[s.dataset.for] || '');
+  show(errs); st.className = 'status'; st.textContent = '';
+  if (Object.keys(errs).length) return;
+  btn.disabled = true; st.textContent = 'Отправляем…';
+  try {
+    if (PREVIEW) throw new Error('Для отправки заявок опубликуйте сайт на хостинге. В локальном предпросмотре отправка отключена.');
+    const payload = {
+      name: d.name.trim(),
+      contact: d.contact.trim(),
+      service: d.service || 'Пока не выбрано',
+      extras: d.extras.length ? d.extras.join(', ') : 'Не выбраны',
+      task: d.task.trim(),
+      consent: 'Согласие на обработку персональных данных дано',
+      _subject: 'Новая заявка с сайта Buzneslab',
+      _template: 'table',
+      _honey: d.website
+    };
+    const r = await fetch('https://formsubmit.co/ajax/saitrabota@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const j = await r.json();
+    if (r.ok && j.success) { st.className = 'status ok'; st.textContent = 'Заявка отправлена. Мы свяжемся с вами.'; f.reset(); clearPre(); }
+    else throw new Error(j.message || 'Сервис не принял заявку. Попробуйте позже.');
+  } catch (er) { st.className = 'status err'; st.textContent = er.message || 'Не удалось отправить. Попробуйте позже.'; }
+  btn.disabled = false;
+});
+
+// меню, активный пункт, год
+$('#year').textContent = new Date().getFullYear();
+$('#burger').onclick = () => { const o = $('#menu').classList.toggle('open'); $('#burger').setAttribute('aria-expanded', o); };
+$('#menu').onclick = () => $('#menu').classList.remove('open');
+const markNav = () => { const k = location.hash.slice(1) || 'home'; $$('#menu a').forEach(a => a.classList.toggle('on', a.dataset.p === k)); };
+
+// hero: печатающийся код
+const code = $('#code');
+if (code) {
+  const lines = ['<site>\n  design: premium\n  mobile: true\n  form: заявка\n</site>', 'bot.menu()\nbot.faq()\nbot.leads → Telegram'];
+  let li = 0, ci = 0;
+  (function type() {
+    const t = lines[li]; code.firstChild ? code.firstChild.nodeValue = t.slice(0, ci) : code.prepend(t.slice(0, ci));
+    if (ci++ < t.length) return setTimeout(type, 55);
+    setTimeout(() => { li = (li + 1) % lines.length; ci = 0; type(); }, 2200);
+  })();
+}
+
+(async function init() {
+  render(); markNav();
+  addEventListener('hashchange', () => { markNav(); applyPrefill(); });
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .05 });
+    $$('.sec').forEach(s => { s.classList.add('rv'); io.observe(s); });
+  }
+})();
+</script><script>
+const T={"home": "Buzneslab — сайты и Telegram-боты для бизнеса в Беларуси", "services": "Услуги и цены — Buzneslab", "about": "О нас — Buzneslab", "process": "Как мы работаем — Buzneslab", "calculator": "Калькулятор стоимости сайта и Telegram-бота — Buzneslab", "faq": "Частые вопросы — Buzneslab", "contacts": "Контакты и заявка — Buzneslab", "privacy": "Политика конфиденциальности — Buzneslab", "terms": "Условия обработки персональных данных — Buzneslab"};
+function route(){const n=location.hash.slice(1)||'home';const ok=document.querySelector('.page[data-page="'+n+'"]')?n:'notfound';
+document.querySelectorAll('.page').forEach(p=>p.hidden=p.dataset.page!==ok);document.title=T[ok]||'Страница не найдена — Buzneslab';scrollTo(0,0);}
+addEventListener('hashchange',route);route();</script>
+</body>
+</html>
